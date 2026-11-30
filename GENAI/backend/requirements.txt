@@ -1,0 +1,27 @@
+fastapi==0.138.1
+uvicorn==0.43.0
+pydantic>=2.0
+pydantic-settings>=2.0
+sqlalchemy==2.1.8
+pymysql==1.2.3
+python-multipart==0.0.24
+python-dotenv==1.2.2
+aiofiles==25.1.0
+
+# ML / AI
+torch==2.12.1
+mediapipe==0.10.33
+opencv-python==4.13.0.92
+scikit-learn==1.9.0
+numpy==2.4.4
+pandas==2.3.3
+matplotlib
+
+# Optional: Gemini assistant
+google-generativeai
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
